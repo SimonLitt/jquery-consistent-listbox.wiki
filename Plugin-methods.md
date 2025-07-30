@@ -1,3 +1,4 @@
+# Plugin methods
 ## add
 ## clear
 ## delete
@@ -46,3 +47,6 @@ Returns selected item value.
 vals()
 
 Returns selected items values.
+
+# Additional
+Standard jQuery Widget Factory methods are available, such as option.
