@@ -2,6 +2,18 @@
 ## add
 ## clear
 ## delete
+**delete(value[, is_quiet][, e])**
+
+Deletes the specified item.
+
+Parameters:
+
+**value**	_Type:string_	Item value.
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
+
 ## getAllData
 ## getData
 ## getDataVar
@@ -9,14 +21,16 @@
 ## getItemData
 ## getItemDataVar
 ## getItemText
-getItemText(value)
-
-value	Type:string	- An item value.
+**getItemText(value)**
 
 Gets item text by value.
+
+Parameters:
+
+**value**	_Type:string_	- An item value.
 ## getSortOrder
 ## getText
-getText()
+**getText()**
 
 Gets selected item text.
 ## hasItem
@@ -40,11 +54,11 @@ Gets selected item text.
 ## updateData
 ## updateItemData
 ## val
-val()
+**val()**
 
 Returns selected item value.
 ## vals
-vals()
+**vals()**
 
 Returns selected items values.
 
