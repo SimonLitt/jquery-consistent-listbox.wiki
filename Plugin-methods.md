@@ -1,4 +1,7 @@
 # Plugin methods
+
+For the most up-to-date and detailed information, please refer to the [docs](https://github.com/SimonLitt/jquery-consistent-listbox/tree/main/docs) directory.
+
 ## add
 ## clear
 ## delete
