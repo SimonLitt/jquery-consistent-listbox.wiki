@@ -18,10 +18,33 @@ Parameters:
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 
 ## getAllData
+**getAllData(is_as_array, is_return_text, text_alias)**
+
+Gets assigned data.
+
+Parameters:
+
+**is_as_array**	_Type:boolean_	Whether to return the result as an array (sorted as in the listbox control), otherwise return the object (when iterating over the properties of this object, the result will be sorted by value). Default false.
+
+**is_return_text**	_Type:boolean_	Update data object field with the item text. Default false.
+
+**text_alias**	_Type:string_	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
 ## getData
+**getData()**
+
+Gets selected item assigned data.
 ## getDataVar
 ## getItem
 ## getItemData
+
+**getItemData(value)**
+
+Gets item assigned data by an item value.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
 ## getItemDataVar
 ## getItemText
 **getItemText(value)**
@@ -56,6 +79,21 @@ Gets selected item text.
 ## unsetItemDataVar
 ## updateData
 ## updateItemData
+**updateItemData(value, data, is_update_text, text_alias)**
+
+Updates related user-defined data by item value. All unaffected properties remain unchanged.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**data**	_Type:object_	Data object.
+
+**is_update_text**	_Type:string_	Whether to update the item text. Default false.
+
+**text_alias**	_Type:string_	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
+
+
 ## val
 **val()**
 
