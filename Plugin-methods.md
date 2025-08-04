@@ -90,6 +90,15 @@ Parameters:
 ## items
 ## length
 ## remove
+remove([is_quiet][, e])
+
+Removes the selected items.
+
+Parameters:
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## replace
 ## replaceData
 ## replaceItemData
