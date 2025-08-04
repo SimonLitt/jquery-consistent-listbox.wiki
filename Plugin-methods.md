@@ -101,6 +101,9 @@ Parameters:
 ## item
 ## items
 ## length
+**length()**
+
+Returns the number of items.
 ## remove
 remove([is_quiet][, e])
 
