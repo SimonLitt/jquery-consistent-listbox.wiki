@@ -81,6 +81,9 @@ Parameters:
 Gets selected item text.
 ## hasItem
 ## hasSelected
+**hasSelected()**
+
+Checks if at least one item is selected.
 ## insert
 **insert(index, item, [, is_quiet][, e])**
 
