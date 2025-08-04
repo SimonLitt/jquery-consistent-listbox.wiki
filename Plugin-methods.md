@@ -3,6 +3,17 @@
 For the most up-to-date and detailed information, please refer to the [docs](https://github.com/SimonLitt/jquery-consistent-listbox/tree/main/docs) directory.
 
 ## add
+**add(item, [, is_quiet][, e])**
+
+Adds a item.
+
+Parameters:
+
+**item**	_Type:object_	Item data.
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## clear
 ## delete
 **delete(value[, is_quiet][, e])**
@@ -62,6 +73,19 @@ Gets selected item text.
 ## hasItem
 ## hasSelected
 ## insert
+**insert(index, item, [, is_quiet][, e])**
+
+Inserts a item into the specified position.
+
+Parameters:
+
+**index**	_Type:number_	Insert position. `autoSort` option can change position after insetrtion.
+
+**item**	_Type:object_	Item data.
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## item
 ## items
 ## length
