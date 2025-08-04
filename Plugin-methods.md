@@ -15,6 +15,15 @@ Parameters:
 
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## clear
+**clear([, is_quiet][, e])**
+
+Deletes all items.
+
+Parameters:
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## delete
 **delete(value[, is_quiet][, e])**
 
