@@ -80,6 +80,13 @@ Parameters:
 
 Gets selected item text.
 ## hasItem
+**hasItem(value)**
+
+Checks if an element with the specified value exists.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
 ## hasSelected
 **hasSelected()**
 
