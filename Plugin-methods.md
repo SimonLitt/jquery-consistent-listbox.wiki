@@ -106,7 +106,21 @@ Parameters:
 
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## item
+**item(is_with_data)**
+
+Gets selected item object.
+
+Parameters:
+
+**is_with_data**	_Type:boolean_	Whether to return assigned data. Default true.
 ## items
+**items(is_with_data)**
+
+Gets list of selected items.
+
+Parameters:
+
+**is_with_data**	_Type:boolean_	Whether to return assigned data. Default true.
 ## length
 **length()**
 
