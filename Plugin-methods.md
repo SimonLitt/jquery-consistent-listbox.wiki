@@ -178,7 +178,31 @@ Parameters:
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 
 ## replaceData
+**replaceData(new_data[, is_update_text][, text_alias])**
+
+Replaces the user-defined data with a new object.
+
+Parameters:
+
+**new_data** 	_Type:object_ 			Data object.
+
+**is_update_text** 	_Type:string_  	Whether to update the item text. Default false.
+
+**text_alias** 	_Type:string_ 	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
 ## replaceItemData
+replaceItemData(value, new_data[, is_update_text][, text_alias])
+
+Replaces the user-defined data with a new object by item value.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**new_data** 	_Type:object_ 			Data object.
+
+**is_update_text** 	_Type:string_  	Whether to update the item text. Default false.
+
+**text_alias** 	_Type:string_ 	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
 ## setDataVar
 **setDataVar(key, prop)**
 
