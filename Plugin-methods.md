@@ -192,16 +192,16 @@ Parameters:
 ## unsetItemDataVar
 ## updateData
 updateData(data[, is_update_text][, text_alias])
+
 Updates related user-defined data. All unaffected properties remain unchanged.
+
 Parameters:
-Name 	Type 	Attributes 	Default 	Description
-data 	object 			Data object.
-is_update_text 	string 	<optional>
-	false 	Whether to update the item text. Default false.
-text_alias 	string 	<optional>
-	"" 	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
 
+**data**	_Type:object_	Data object.
 
+**is_update_text**	_Type:string_	Whether to update the item text. Default false.
+
+**text_alias**	_Type:string_	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
 
 ## updateItemData
 **updateItemData(value, data[, is_update_text][, text_alias])**
