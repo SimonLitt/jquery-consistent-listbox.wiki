@@ -186,7 +186,7 @@ Sets a user-defined data property by key.
 
 Parameters:
 
-**key 	_Type**:string_ 	Property key.
+**key** 	_Type:string_ 	Property key.
 
 **prop** 	_Type:string_ 	Property value.
 ## setItemDataVar
@@ -198,7 +198,7 @@ Parameters:
 
 **value**	_Type:string_	An item value.
 
-**key 	_Type**:string_ 	Property key.
+**key** 	_Type:string_ 	Property key.
 
 **prop** 	_Type:string_ 	Property value.
 
