@@ -212,6 +212,16 @@ Parameters:
 **value**	_Type:string_	An item value.
 
 **text** 	_Type:string_ 	New text for the selected item.
+## setItemVal
+**setItemVal(value, new_value)**
+
+Replaces selected item value.
+
+Parameters:
+
+**value** 	_Type:string_ 	An item value.
+
+**new_value** 	_Type:string_ 	New item value.
 ## setSortOrder
 **setSortOrder(sort_order)**
 
@@ -229,6 +239,14 @@ Sets selected item text.
 Parameters:
 
 **text** 	_Type:string_ 	New text for the selected item.
+## setVal
+**setVal(new_value)**
+
+Replaces selected item value.
+
+Parameters:
+
+**new_value** 	_Type:string_ 	New item value.
 ## sort
 **sort()**
 
