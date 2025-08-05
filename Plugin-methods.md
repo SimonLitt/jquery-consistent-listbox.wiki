@@ -284,7 +284,23 @@ Parameters:
 
 **is_sort_by_data_prop** 	_Type:boolean_ 	Determines whether sorting will be done by `sort_order` property of the related data. Default null, what does sort by item text mean. If true, then sort by `sort_order` property of the related data. If false, then sort by value.
 ## unsetDataVar
+**unsetDataVar(key)**
+
+Unsets a user-defined data property property by key.
+
+Parameters:
+
+**key** 	_Type:string_ 	Property key.
 ## unsetItemDataVar
+**unsetItemDataVar(value, key)**
+
+Unsets a user-defined data property property by item value and property key. 
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**key** 	_Type:string_ 	Property key.
 ## updateData
 updateData(data[, is_update_text][, text_alias])
 
