@@ -203,6 +203,19 @@ Parameters:
 **is_update_text** 	_Type:string_  	Whether to update the item text. Default false.
 
 **text_alias** 	_Type:string_ 	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
+## select
+**select(value[, is_quiet][, e])**
+
+Selects the specified item.
+
+Parameters:
+
+value 	string | Array.<string> 			An item value, or an array of item values. If the value is null or undefined, the selection is removed.
+
+is_quiet 	_Type:boolean_ 	Disable or enable call `onChange`. Default false.
+
+e 	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
+
 ## setDataVar
 **setDataVar(key, prop)**
 
