@@ -237,7 +237,7 @@ Parameters:
 
 **text** 	_Type:string_ 	New text for the selected item.
 ## setItemVal
-**setItemVal(value, new_value)**
+**setItemVal(value, new_value[, is_quiet][, e])**
 
 Replaces selected item value.
 
@@ -246,6 +246,10 @@ Parameters:
 **value** 	_Type:string_ 	An item value.
 
 **new_value** 	_Type:string_ 	New item value.
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## setSortOrder
 **setSortOrder(sort_order)**
 
@@ -264,13 +268,17 @@ Parameters:
 
 **text** 	_Type:string_ 	New text for the selected item.
 ## setVal
-**setVal(new_value)**
+**setVal(new_value[, is_quiet][, e])**
 
 Replaces selected item value.
 
 Parameters:
 
 **new_value** 	_Type:string_ 	New item value.
+
+**is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
+
+**e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## sort
 **sort()**
 
