@@ -75,6 +75,9 @@ Parameters:
 
 **value**	_Type:string_	- An item value.
 ## getSortOrder
+**getSortOrder()**
+
+Returns `sort_order` property of the related data. 
 ## getText
 **getText()**
 
@@ -153,6 +156,14 @@ Parameters:
 ## setItemDataVar
 ## setItemText
 ## setSortOrder
+**setSortOrder(sort_order)**
+
+Sets `sort_order` property of the related data.
+
+Parameters:
+
+**sort_order** 	_Type:number_ 	`sort_order` value.
+
 ## setText
 ## sort
 ## unsetDataVar
