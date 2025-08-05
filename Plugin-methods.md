@@ -302,7 +302,7 @@ Parameters:
 
 **key** 	_Type:string_ 	Property key.
 ## updateData
-updateData(data[, is_update_text][, text_alias])
+**updateData(data[, is_update_text][, text_alias])**
 
 Updates related user-defined data. All unaffected properties remain unchanged.
 
