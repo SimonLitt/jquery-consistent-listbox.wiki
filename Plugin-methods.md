@@ -38,7 +38,7 @@ Parameters:
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 
 ## getAllData
-**getAllData(is_as_array, is_return_text, text_alias)**
+**getAllData([is_as_array][, is_return_text][, text_alias])**
 
 Gets assigned data.
 
@@ -55,6 +55,15 @@ Parameters:
 Gets selected item assigned data.
 ## getDataVar
 ## getItem
+**getItem(value[, is_with_data])**
+
+Gets item object by an item value.
+
+Parameters:
+
+**value** 	_Type:string_ 			An item value.
+
+**is_with_data** 	_Type:boolean_  	Whether to return assigned data. Default true.
 ## getItemData
 
 **getItemData(value)**
@@ -109,7 +118,7 @@ Parameters:
 
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## item
-**item(is_with_data)**
+**item([is_with_data])**
 
 Gets selected item object.
 
@@ -117,7 +126,7 @@ Parameters:
 
 **is_with_data**	_Type:boolean_	Whether to return assigned data. Default true.
 ## items
-**items(is_with_data)**
+**items([is_with_data])**
 
 Gets list of selected items.
 
@@ -140,11 +149,13 @@ Parameters:
 **e**	_Type:object_	jQuery event or another data which will be transferred to `onChange`. Default null.
 ## replace
 
-**replace([, is_quiet][, e])**
+**replace(new_data[, is_quiet][, e])**
 
 Deletes all items and insert specified new items.
 
 Parameters:
+
+**new_data**	_Type:object_	Data object.
 
 **is_quiet**	_Type:boolean_	Disable or enable call `onChange`. Default false.
 
@@ -180,8 +191,20 @@ Parameters:
 ## unsetDataVar
 ## unsetItemDataVar
 ## updateData
+updateData(data[, is_update_text][, text_alias])
+Updates related user-defined data. All unaffected properties remain unchanged.
+Parameters:
+Name 	Type 	Attributes 	Default 	Description
+data 	object 			Data object.
+is_update_text 	string 	<optional>
+	false 	Whether to update the item text. Default false.
+text_alias 	string 	<optional>
+	"" 	From which property of the data to take the value of the text. Default is empty string, which means take it from the `text` property of the data object.
+
+
+
 ## updateItemData
-**updateItemData(value, data, is_update_text, text_alias)**
+**updateItemData(value, data[, is_update_text][, text_alias])**
 
 Updates related user-defined data by item value. All unaffected properties remain unchanged.
 
