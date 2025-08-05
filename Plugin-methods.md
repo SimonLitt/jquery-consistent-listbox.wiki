@@ -54,6 +54,13 @@ Parameters:
 
 Gets selected item assigned data.
 ## getDataVar
+**getDataVar(key)**
+
+Gets a user-defined data property by key.
+
+Parameters:
+
+**key** 	_Type:string_ 	Property key.
 ## getItem
 **getItem(value[, is_with_data])**
 
@@ -65,7 +72,6 @@ Parameters:
 
 **is_with_data** 	_Type:boolean_  	Whether to return assigned data. Default true.
 ## getItemData
-
 **getItemData(value)**
 
 Gets item assigned data by an item value.
@@ -75,6 +81,16 @@ Parameters:
 **value**	_Type:string_	An item value.
 
 ## getItemDataVar
+
+**getItemDataVar(value, key)**
+
+Gets user-defined data property by item value and property key.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**key** 	_Type:string_ 	Property key.
 ## getItemText
 **getItemText(value)**
 
@@ -164,8 +180,38 @@ Parameters:
 ## replaceData
 ## replaceItemData
 ## setDataVar
+**setDataVar(key, prop)**
+
+Sets a user-defined data property by key. 
+
+Parameters:
+
+**key 	_Type**:string_ 	Property key.
+
+**prop** 	_Type:string_ 	Property value.
 ## setItemDataVar
+**setItemDataVar(value, key, prop)**
+
+Sets user-defined data property by item value and property key.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**key 	_Type**:string_ 	Property key.
+
+**prop** 	_Type:string_ 	Property value.
+
 ## setItemText
+**setItemText(value, text)**
+
+Sets item text by value.
+
+Parameters:
+
+**value**	_Type:string_	An item value.
+
+**text** 	_Type:string_ 	New text for the selected item.
 ## setSortOrder
 **setSortOrder(sort_order)**
 
@@ -176,6 +222,13 @@ Parameters:
 **sort_order** 	_Type:number_ 	`sort_order` value.
 
 ## setText
+**setText(text)**
+
+Sets selected item text.
+
+Parameters:
+
+**text** 	_Type:string_ 	New text for the selected item.
 ## sort
 **sort()**
 
