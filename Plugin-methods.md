@@ -166,6 +166,17 @@ Parameters:
 
 ## setText
 ## sort
+**sort()**
+
+Sorts items. 
+## sortBy
+**sortBy([is_sort_by_data_prop])**
+
+Sorts items. 
+
+Parameters:
+
+**is_sort_by_data_prop** 	_Type:boolean_ 	Determines whether sorting will be done by `sort_order` property of the related data. Default null, what does sort by item text mean. If true, then sort by `sort_order` property of the related data. If false, then sort by value.
 ## unsetDataVar
 ## unsetItemDataVar
 ## updateData
